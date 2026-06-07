@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: Factory-Method
+
+server:
+  port: 8082
